@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kiri Bank | Modern Banking for Cambodia</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-inner">
+      <div class="top-contact">
+        <span>📞 24/7 Hotline: <strong>+855 23 999 888</strong></span>
+        <span>✉ info@kiribank.com.kh</span>
+      </div>
+      <div class="top-actions">
+        <a href="#branches">Branches & ATMs</a>
+        <a href="#rates">Exchange Rates</a>
+        <div class="lang-switch">
+          <a href="#" class="active">EN</a>
+          <span>|</span>
+          <a href="#">ខ្មែរ</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <div class="logo-mark">K</div>
+        <div class="logo-text">
+          <span class="brand-name">KIRI BANK</span>
+          <span class="brand-tagline">Growing With You</span>
+        </div>
+      </a>
+
+      <nav class="main-nav">
+        <a href="#personal">Personal</a>
+        <a href="#business">Business</a>
+        <a href="#digital">Digital Banking</a>
+        <a href="#loans">Loans</a>
+        <a href="#about">About Us</a>
+      </nav>
+
+      <div class="header-cta">
+        <a href="#login" class="btn btn-outline">iBanking</a>
+        <a href="#open-account" class="btn btn-primary">Open Account</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="hero-badge">Kiri Mobile Banking 2.0</span>
+        <h1>Empowering Your Financial Future</h1>
+        <p>
+          Seamless digital banking, competitive savings rates, and flexible business loans tailored for individuals and enterprises across Cambodia.
+        </p>
+        <div class="hero-buttons">
+          <a href="#loans" class="btn btn-accent">Explore Loans</a>
+          <a href="#digital" class="btn btn-light">Download App</a>
+        </div>
+      </div>
+
+      <!-- Daily Exchange Rate Card -->
+      <aside class="rate-card" id="rates">
+        <div class="rate-header">
+          <h3>Exchange Rates</h3>
+          <span class="rate-date">Updated Daily</span>
+        </div>
+        <table class="rate-table">
+          <thead>
+            <tr>
+              <th>Currency</th>
+              <th>Buy</th>
+              <th>Sell</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>USD / KHR</strong></td>
+              <td>4,050</td>
+              <td>4,085</td>
+            </tr>
+            <tr>
+              <td><strong>EUR / KHR</strong></td>
+              <td>4,320</td>
+              <td>4,410</td>
+            </tr>
+            <tr>
+              <td><strong>THB / KHR</strong></td>
+              <td>114.5</td>
+              <td>118.2</td>
+            </tr>
+            <tr>
+              <td><strong>CNY / KHR</strong></td>
+              <td>552.0</td>
+              <td>568.5</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="rate-note">*Indicative rates only. Subject to change without prior notice.</p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- Quick Service Strip -->
+  <section class="quick-services">
+    <div class="container quick-grid">
+      <a href="#loans" class="quick-item">
+        <div class="quick-icon">💼</div>
+        <span>Loan Calculator</span>
+      </a>
+      <a href="#digital" class="quick-item">
+        <div class="quick-icon">📱</div>
+        <span>KHQR Payment</span>
+      </a>
+      <a href="#personal" class="quick-item">
+        <div class="quick-icon">🏦</div>
+        <span>Fixed Deposit</span>
+      </a>
+      <a href="#branches" class="quick-item">
+        <div class="quick-icon">📍</div>
+        <span>ATM / Branch</span>
+      </a>
+      <a href="#about" class="quick-item">
+        <div class="quick-icon">🎧</div>
+        <span>Customer Care</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- Featured Products & Services -->
+  <section class="section" id="personal">
+    <div class="container">
+      <div class="section-heading">
+        <h2>Banking Products & Services</h2>
+        <p>Comprehensive financial solutions designed to support your everyday needs and long-term ambitions.</p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="product-card">
+          <div class="card-tag">Savings</div>
+          <h3>Savings & Deposit Accounts</h3>
+          <p>Grow your wealth securely with attractive interest rates on USD and KHR savings and term deposit accounts.</p>
+          <a href="#" class="card-link">Learn More →</a>
+        </article>
+
+        <article class="product-card" id="loans">
+          <div class="card-tag">Financing</div>
+          <h3>SME & Agricultural Loans</h3>
+          <p>Flexible repayment terms and competitive rates to expand your business, purchase equipment, or fund operations.</p>
+          <a href="#" class="card-link">Learn More →</a>
+        </article>
+
+        <article class="product-card" id="digital">
+          <div class="card-tag">Digital</div>
+          <h3>Kiri Mobile & Bakong KHQR</h3>
+          <p>Instant interbank transfers via Bakong, utility bill payments, mobile top-ups, and cardless ATM withdrawals.</p>
+          <a href="#" class="card-link">Learn More →</a>
+        </article>
+
+        <article class="product-card" id="business">
+          <div class="card-tag">Cards</div>
+          <h3>Debit & Virtual Cards</h3>
+          <p>Shop globally and locally with secure contactless cards, instant card lock/unlock, and real-time SMS alerts.</p>
+          <a href="#" class="card-link">Learn More →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News & Announcements -->
+  <section class="section section-alt" id="about">
+    <div class="container">
+      <div class="section-heading">
+        <h2>News & Promotions</h2>
+        <p>Stay updated with the latest announcements, partnerships, and exclusive offers from Kiri Bank.</p>
+      </div>
+
+      <div class="news-grid">
+        <article class="news-card">
+          <div class="news-date">December 2026</div>
+          <h3>Kiri Bank Launches Instant Online Account Opening</h3>
+          <p>Open a full Kiri Bank savings account in under 3 minutes using your smartphone and National ID card.</p>
+          <a href="#" class="card-link">Read More →</a>
+        </article>
+
+        <article class="news-card">
+          <div class="news-date">November 2026</div>
+          <h3>Special 5.5% p.a. Rate on 12-Month Fixed Deposits</h3>
+          <p>Lock in higher returns before year-end with our promotional Fixed Deposit campaign for new and existing customers.</p>
+          <a href="#" class="card-link">Read More →</a>
+        </article>
+
+        <article class="news-card">
+          <div class="news-date">October 2026</div>
+          <h3>Zero Fee Transfers via Bakong KHQR Network</h3>
+          <p>Enjoy seamless, fee-free interbank transfers and merchant payments nationwide using the Kiri Mobile App.</p>
+          <a href="#" class="card-link">Read More →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer" id="branches">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="logo footer-logo">
+          <div class="logo-mark">K</div>
+          <div class="logo-text">
+            <span class="brand-name">KIRI BANK</span>
+            <span class="brand-tagline">Growing With You</span>
+          </div>
+        </div>
+        <p class="footer-desc">
+          Head Office: Preah Norodom Blvd, Sangkat Tonle Bassac, Khan Chamkarmon, Phnom Penh, Cambodia.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Personal Banking</h4>
+        <ul>
+          <li><a href="#">Savings Account</a></li>
+          <li><a href="#">Fixed Deposit</a></li>
+          <li><a href="#">Home Loans</a></li>
+          <li><a href="#">Debit Cards</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Business Banking</h4>
+        <ul>
+          <li><a href="#">Corporate Accounts</a></li>
+          <li><a href="#">SME Financing</a></li>
+          <li><a href="#">Payroll Services</a></li>
+          <li><a href="#">KHQR Merchant</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul>
+          <li>Hotline: +855 23 999 888</li>
+          <li>Email: info@kiribank.com.kh</li>
+          <li>Mon–Fri: 8:00 AM – 4:00 PM</li>
+          <li>Sat: 8:00 AM – 12:00 PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>© 2026 Kiri Bank Plc. All Rights Reserved.</span>
+        <div class="footer-links">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+          <a href="#">Security Tips</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
